@@ -32,7 +32,7 @@ class User extends Authenticatable
         'password',
         'remember_token',
     ];
-
+    public function aiPersonas() { return $this->hasMany(AiPersona::class); }
     /**
      * Get the attributes that should be cast.
      *
